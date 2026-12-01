@@ -7,7 +7,7 @@ expose:
     hosts:
       core: registry.unixworld.io
 persistence:
-  enabled: true
+  enabled: false
   persistentVolumeClaim:
     registry:
       accessMode: ReadWriteMany
