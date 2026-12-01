@@ -32,3 +32,5 @@ jobservice:
   replicas: 1
 registry:
   replicas: 1
+
+logLevel: debug
