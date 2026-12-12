@@ -1,0 +1,30 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: portworx
+
+resources:
+  - operator.yaml
+  - storagecluster.yaml
+
+patches:
+  - target:
+      kind: Deployment
+      name: portworx-operator
+    patch: |-
+      apiVersion: apps/v1
+      kind: Deployment
+      metadata:
+        name: portworx-operator
+        labels:
+          storage: px
+        annotations:
+          argocd.argoproj.io/sync-wave: "0"
+      spec:
+        selector:
+          matchLabels:
+            storage: px
+        template:
+          metadata:
+            labels:
+              storage: px
