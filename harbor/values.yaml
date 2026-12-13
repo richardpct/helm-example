@@ -11,7 +11,8 @@ persistence:
   persistentVolumeClaim:
     registry:
       accessMode: ReadWriteMany
-      size: 5Gi
+      size: 10Gi
+      storageClass: "px-csi-replicated"
     jobservice:
       jobLog:
         accessMode: ReadWriteMany
