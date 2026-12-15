@@ -6,7 +6,8 @@ namespace: portworx
 resources:
   - operator.yaml
   - storagecluster.yaml
-
+  - storageclass.yaml
+ 
 patches:
   - target:
       kind: Deployment
