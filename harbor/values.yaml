@@ -12,7 +12,6 @@ persistence:
     registry:
       accessMode: ReadWriteMany
       size: 10Gi
-      storageClass: "px-csi-replicated"
     jobservice:
       jobLog:
         accessMode: ReadWriteMany
