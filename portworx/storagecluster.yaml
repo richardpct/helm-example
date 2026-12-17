@@ -1,0 +1,18 @@
+apiVersion: core.libopenstorage.org/v1
+kind: StorageCluster
+metadata:
+  name: portworx
+  namespace: portworx
+  annotations:
+    argocd.argoproj.io/sync-wave: "1"
+    argocd.argoproj.io/sync-options: Prune=false,Delete=false
+  labels:
+    storage: px
+spec:
+  image: portworx/oci-monitor:3.7.2
+  kvdb:
+    internal: true
+  storage:
+    useAll: false
+    devices:
+      - /dev/sdb
