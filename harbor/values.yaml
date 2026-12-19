@@ -17,10 +17,10 @@ persistence:
         accessMode: ReadWriteMany
         size: 1Gi
 portal:
-  replicas: 2
+  replicas: 1
 core:
-  replicas: 2
+  replicas: 1
 jobservice:
-  replicas: 2
+  replicas: 1
 registry:
-  replicas: 2
+  replicas: 1
