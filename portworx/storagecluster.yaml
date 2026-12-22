@@ -9,6 +9,9 @@ metadata:
   labels:
     storage: px
 spec:
+  monitoring:
+    prometheus:
+      enabled: true
   image: portworx/oci-monitor:3.7.2
   kvdb:
     internal: true
