@@ -13,8 +13,13 @@ spec:
     prometheus:
       enabled: true
       exportMetrics: true
-      alertManager:
-        enabled: true
+  autopilot:
+    enabled: true
+    providers:
+      - name: default
+        type: prometheus
+        params:
+          url: http://px-prometheus:9090
   image: portworx/oci-monitor:3.7.2
   kvdb:
     internal: true
