@@ -27,3 +27,4 @@ spec:
     useAll: false
     devices:
       - /dev/sdb
+    systemMetadataDevice: /dev/sdc
