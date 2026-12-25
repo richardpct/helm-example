@@ -9,6 +9,17 @@ metadata:
   labels:
     storage: px
 spec:
+  monitoring:
+    prometheus:
+      enabled: true
+      exportMetrics: true
+  autopilot:
+    enabled: true
+    providers:
+      - name: default
+        type: prometheus
+        params:
+          url: http://px-prometheus:9090
   image: portworx/oci-monitor:3.7.2
   kvdb:
     internal: true
@@ -16,3 +27,4 @@ spec:
     useAll: false
     devices:
       - /dev/sdb
+    systemMetadataDevice: /dev/sdc
